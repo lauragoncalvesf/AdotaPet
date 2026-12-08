@@ -1,0 +1,2 @@
+@import "tailwindcss";
+body{font-family:Inter,system-ui,sans-serif;color:#1e293b;background:#f8fafc}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.45}input,textarea,select{outline-color:#16a34a} 
